@@ -1,0 +1,15 @@
+{
+    "gross_revenue": 10642110.804000001,
+    "return_value": 893979.73,
+    "net_revenue": 9748131.074000001,
+    "total_orders": 19960,
+    "total_customers": 4338,
+    "total_units": 5572420,
+    "average_order_value": 533.171883967936,
+    "repeat_customers": 2845,
+    "repeat_purchase_rate": 0.6558321807284463,
+    "return_value_rate": 0.08400398628287012,
+    "identified_customer_revenue": 8887208.894000001,
+    "start_date": "2010-12-01 08:26:00",
+    "end_date": "2011-12-09 12:50:00"
+}
