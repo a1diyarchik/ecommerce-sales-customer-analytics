@@ -1,0 +1,38 @@
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Datasets
+data/raw/*
+data/processed/*
+
+# Database
+database/
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment variables
+.env
+.env.*
+
+# Temporary files
+*.log
+*.tmp
+*.pbix.tmp
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
